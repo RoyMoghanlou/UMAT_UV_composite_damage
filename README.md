@@ -314,7 +314,7 @@ On the first call at each point, the subroutine checks four dimensionless ratios
 
 If you use this code, please cite:
 
-> [Your Name] (2026). *UMAT for coupled UV degradation and mechanical damage in fibre-reinforced composites* (Version 2.3) [Computer software]. https://github.com/[your-username]/umat-uv-composite-damage
+> Roy R. Moghanlou (2026). *UMAT for coupled UV degradation and mechanical damage in fibre-reinforced composites* (Version 2.3) [Computer software]. https://github.com/[your-username]/umat-uv-composite-damage
 
 ## 10. License
 
@@ -322,4 +322,4 @@ MIT License. See [LICENSE](LICENSE).
 
 ## 11. Contact
 
-[Your Name], [Your Institution], [your email]
+Roy R. Moghanlou, Louisiana State University, mrouhi1@lsu.edu
